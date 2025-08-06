@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Tarot || Escolha uma carta</title>
+    <link rel="stylesheet" href="./css/index.css"/>
+    <script src="./js/app.js" defer></script>
+</head>
+<body>
+      <div class="container">
+
+    <header>
+    <div class="header-yn">
+    <h1>VEJA ALÉM</h1>
+    <h2 class="header__subtitle">- Tarot -</h2>
+    <p class="header__paragraph">Pense no que você precisa saber e clique no cartão abaixo para ver sua resposta</p>
+    </div>
+    </header>
+
+    <main>
+    <div class="main__container-cards">
+    <div id="card" class="main__tarot-card"></div>
+    <div id="card" class="main__tarot-card"></div>
+    <div id="card" class="main__tarot-card"></div>
+    </div>
+    <div id="modalContainer"  class="modal-background">
+    <div id="modal" class="main__tarot-modal">
+    <div class="main__tarot-modal__container">
+        <div class="main__tarot-modal__tarot-card">
+        <div class="main__tarot-modal__card-photo">
+            <img id="photo" alt=""/></div>
+        <div id="card-name" class="main__tarot-modal__card-name"></div>
+    </div>
+    
+    <div class="main__tarot-modal__tarot-answer">
+    <div class="main__tarot-modal__tarot-modal-yn-close">
+        
+         <h2><b>A sua respsota é:</b> <span id="yes-or-no"></span></h2>
+         <div id="closeButton" class="main__tarot-modal__close">x</div>
+    </div>
+   
+    <div id="explanation" class="main__tarot-modal__explanation">
+    </div>
+    <div class="main__tarot-modal__buttons">
+    <button id="again">Tente novamente</button>
+    </div>
+    </div>
+    </div>
+    </div>
+</div>
+    </main>
+    <footer>Abrindo os seus caminhos para o futuro.</footer>
+    </div>
+</body>
+</html>
